@@ -1,6 +1,6 @@
 [versions]
 tbdLibs = "20261202.0840"
-sykepengerGradlePlugins = "20261202.0800"
+sykepengerGradlePlugins = "20261209.1504"
 
 [libraries]
 handlebars = "com.github.jknack:handlebars:4.5.8"
